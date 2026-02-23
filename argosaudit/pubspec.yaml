@@ -34,22 +34,22 @@ dependencies:
   cupertino_icons: ^1.0.8
   provider: ^6.0.5
   image_picker: ^1.0.7
-  camera: ^0.10.5
-  file_picker: ^6.1.1
+  camera: ^0.11.4
+  file_picker: ^10.3.10
   video_player: ^2.7.2
-  geolocator: ^10.1.0
+  geolocator: ^14.0.2
   google_maps_flutter: ^2.5.0
-  speech_to_text: ^6.3.0
-  connectivity_plus: ^4.0.1
+  speech_to_text: ^7.3.0
+  connectivity_plus: ^7.0.0
   pdf: ^3.10.4
   printing: ^5.11.0
   hive: ^2.2.3
   sembast: ^3.4.0
   sqflite: ^2.3.0
   jwt_decode: ^0.3.1
-  flutter_secure_storage: ^9.0.0
-  firebase_messaging: ^14.7.0
-  flutter_local_notifications: ^16.1.0
+  flutter_secure_storage: ^10.0.0
+  firebase_messaging: ^16.1.1
+  flutter_local_notifications: ^20.1.0
   flutter_localizations:
     sdk: flutter
   intl: 0.20.2
